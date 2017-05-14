@@ -17,4 +17,4 @@ If you managed to run the above code without errors, then you should be good to 
 [-] adb executable not found
 ```
 
-I recommend taking the time to but the platform-tools directory in the SDK in your $PATH as it will save you a lot of typing.
+I recommend taking the time to put the platform-tools directory in the SDK in your $PATH as it will save you a lot of typing.
